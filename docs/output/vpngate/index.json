@@ -1,18 +1,10 @@
 [
   {
     "file": "vpngate-US-01.ovpn",
-    "host": "vpn728385403",
-    "ip": "71.193.15.231",
+    "host": "eanoan-network",
+    "ip": "9.205.154.244",
     "country": "US",
-    "speed_mbps": 526.17,
-    "ping_ms": 18
-  },
-  {
-    "file": "vpngate-US-02.ovpn",
-    "host": "vpn100383739",
-    "ip": "128.211.249.131",
-    "country": "US",
-    "speed_mbps": 74.77,
-    "ping_ms": 6
+    "speed_mbps": 475.83,
+    "ping_ms": 0
   }
 ]
