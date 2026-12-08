@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated_at": "2026-12-08 13:42:15",
-  "updated_ts": 1796737337,
+  "updated_at": "2026-12-08 16:29:30",
+  "updated_ts": 1796747372,
   "count": 600,
   "counts": {
     "clash": 600,
@@ -13,5 +13,5 @@
   "sources_ok": 39,
   "sources_total": 50,
   "repo": "xzm1219311/free-node-hub",
-  "elapsed_s": 71.9
+  "elapsed_s": 75.7
 }
