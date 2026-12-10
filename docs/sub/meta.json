@@ -1,15 +1,15 @@
 {
   "title": "node-sub",
   "repo": "xzm1219311/free-node-hub",
-  "generated_at": "2026-12-10 08:54:42",
-  "generated_ts": 1796892882,
+  "generated_at": "2026-12-10 11:00:46",
+  "generated_ts": 1796900446,
   "tz": "UTC",
   "count": 600,
   "us": 599,
-  "us_home": 25,
+  "us_home": 26,
   "us_suspected": 0,
-  "us_native": 25,
-  "vpngate": 95,
+  "us_native": 26,
+  "vpngate": 98,
   "sources_ok": 39,
   "sources_total": 50,
   "by_country": {
@@ -17,18 +17,28 @@
     "FR": 1
   },
   "by_type": {
-    "vless": 431,
-    "trojan": 79,
+    "vless": 427,
+    "trojan": 77,
     "vmess": 57,
-    "ss": 17,
-    "http": 13,
-    "anytls": 1,
-    "socks5": 1,
-    "ssr": 1
+    "http": 18,
+    "ss": 18,
+    "socks5": 2,
+    "anytls": 1
   },
   "top": [
     {
-      "name": "🇺🇸 US · 家宽·原生 | NetActuate Inc | 01",
+      "name": "🇺🇸 US · 家宽·原生 | G-Core Labs S.A. | 01",
+      "type": "vless",
+      "server": "176.126.122.121",
+      "country": "US",
+      "isp": "G-Core Labs S.A.",
+      "residential": true,
+      "suspected": false,
+      "native": true,
+      "ms": 10
+    },
+    {
+      "name": "🇺🇸 US · 家宽·原生 | NetActuate Inc | 02",
       "type": "http",
       "server": "162.217.114.50",
       "country": "US",
@@ -36,10 +46,32 @@
       "residential": true,
       "suspected": false,
       "native": true,
-      "ms": 8
+      "ms": 33
     },
     {
-      "name": "🇺🇸 US · 家宽·原生 | Railway | 02",
+      "name": "🇺🇸 US · 家宽·原生 | NetCrafters OU | 03",
+      "type": "vless",
+      "server": "82.148.230.250",
+      "country": "US",
+      "isp": "NetCrafters OU",
+      "residential": true,
+      "suspected": false,
+      "native": true,
+      "ms": 42
+    },
+    {
+      "name": "🇺🇸 US · 家宽·原生 | G-Core Labs S.A. | 04",
+      "type": "vless",
+      "server": "hostelers-vocatives.freevideochats.org",
+      "country": "US",
+      "isp": "G-Core Labs S.A.",
+      "residential": true,
+      "suspected": false,
+      "native": true,
+      "ms": 43
+    },
+    {
+      "name": "🇺🇸 US · 家宽·原生 | Railway | 05",
       "type": "vless",
       "server": "x4g-production-8eb3.up.railway.app",
       "country": "US",
@@ -47,51 +79,18 @@
       "residential": true,
       "suspected": false,
       "native": true,
-      "ms": 11
-    },
-    {
-      "name": "🇺🇸 US · 家宽·原生 | Railway | 03",
-      "type": "vless",
-      "server": "marzban-node-production-46eb.up.railway.app",
-      "country": "US",
-      "isp": "Railway",
-      "residential": true,
-      "suspected": false,
-      "native": true,
-      "ms": 11
-    },
-    {
-      "name": "🇺🇸 US · 家宽·原生 | Railway | 04",
-      "type": "vmess",
-      "server": "morteza456786tg-production.up.railway.app",
-      "country": "US",
-      "isp": "Railway",
-      "residential": true,
-      "suspected": false,
-      "native": true,
-      "ms": 12
-    },
-    {
-      "name": "🇺🇸 US · 家宽·原生 | Railway | 05",
-      "type": "vmess",
-      "server": "am45enad-production.up.railway.app",
-      "country": "US",
-      "isp": "Railway",
-      "residential": true,
-      "suspected": false,
-      "native": true,
-      "ms": 12
+      "ms": 60
     },
     {
       "name": "🇺🇸 US · 家宽·原生 | Railway | 06",
-      "type": "vmess",
-      "server": "vtowesrqlmj-production.up.railway.app",
+      "type": "vless",
+      "server": "soskeynets.up.railway.app",
       "country": "US",
       "isp": "Railway",
       "residential": true,
       "suspected": false,
       "native": true,
-      "ms": 12
+      "ms": 61
     },
     {
       "name": "🇺🇸 US · 家宽·原生 | Railway | 07",
@@ -102,142 +101,10 @@
       "residential": true,
       "suspected": false,
       "native": true,
-      "ms": 12
+      "ms": 62
     },
     {
       "name": "🇺🇸 US · 家宽·原生 | Railway | 08",
-      "type": "vless",
-      "server": "x4g-production-d4c1.up.railway.app",
-      "country": "US",
-      "isp": "Railway",
-      "residential": true,
-      "suspected": false,
-      "native": true,
-      "ms": 12
-    },
-    {
-      "name": "🇺🇸 US · 家宽·原生 | Railway | 09",
-      "type": "vless",
-      "server": "soskeynets-node-production-a5d6.up.railway.app",
-      "country": "US",
-      "isp": "Railway",
-      "residential": true,
-      "suspected": false,
-      "native": true,
-      "ms": 12
-    },
-    {
-      "name": "🇺🇸 US · 家宽·原生 | Railway | 10",
-      "type": "vless",
-      "server": "x4g-production-7c06.up.railway.app",
-      "country": "US",
-      "isp": "Railway",
-      "residential": true,
-      "suspected": false,
-      "native": true,
-      "ms": 12
-    },
-    {
-      "name": "🇺🇸 US · 家宽·原生 | Railway | 11",
-      "type": "vless",
-      "server": "soskeynets.up.railway.app",
-      "country": "US",
-      "isp": "Railway",
-      "residential": true,
-      "suspected": false,
-      "native": true,
-      "ms": 12
-    },
-    {
-      "name": "🇺🇸 US · 家宽·原生 | Railway | 12",
-      "type": "vless",
-      "server": "x4g-production-zps54.up.railway.app",
-      "country": "US",
-      "isp": "Railway",
-      "residential": true,
-      "suspected": false,
-      "native": true,
-      "ms": 12
-    },
-    {
-      "name": "🇺🇸 US · 家宽·原生 | Railway | 13",
-      "type": "vless",
-      "server": "soskeynets-node-production-46eb.up.railway.app",
-      "country": "US",
-      "isp": "Railway",
-      "residential": true,
-      "suspected": false,
-      "native": true,
-      "ms": 12
-    },
-    {
-      "name": "🇺🇸 US · 家宽·原生 | Railway | 14",
-      "type": "vless",
-      "server": "soskeynets-node-production-de530.up.railway.app",
-      "country": "US",
-      "isp": "Railway",
-      "residential": true,
-      "suspected": false,
-      "native": true,
-      "ms": 12
-    },
-    {
-      "name": "🇺🇸 US · 家宽·原生 | Railway | 15",
-      "type": "vmess",
-      "server": "moeyuwdn-production.up.railway.app",
-      "country": "US",
-      "isp": "Railway",
-      "residential": true,
-      "suspected": false,
-      "native": true,
-      "ms": 13
-    },
-    {
-      "name": "🇺🇸 US · 家宽·原生 | Railway | 16",
-      "type": "vmess",
-      "server": "siderail-production-a994.up.railway.app",
-      "country": "US",
-      "isp": "Railway",
-      "residential": true,
-      "suspected": false,
-      "native": true,
-      "ms": 13
-    },
-    {
-      "name": "🇺🇸 US · 家宽·原生 | Railway | 17",
-      "type": "vmess",
-      "server": "linouitehgt-production.up.railway.app",
-      "country": "US",
-      "isp": "Railway",
-      "residential": true,
-      "suspected": false,
-      "native": true,
-      "ms": 13
-    },
-    {
-      "name": "🇺🇸 US · 家宽·原生 | Railway | 18",
-      "type": "vmess",
-      "server": "moer67gv-production.up.railway.app",
-      "country": "US",
-      "isp": "Railway",
-      "residential": true,
-      "suspected": false,
-      "native": true,
-      "ms": 13
-    },
-    {
-      "name": "🇺🇸 US · 家宽·原生 | Railway | 19",
-      "type": "vmess",
-      "server": "panel-production-3905.up.railway.app",
-      "country": "US",
-      "isp": "Railway",
-      "residential": true,
-      "suspected": false,
-      "native": true,
-      "ms": 13
-    },
-    {
-      "name": "🇺🇸 US · 家宽·原生 | Railway | 20",
       "type": "vless",
       "server": "3x-ui-upgrade-prod.up.railway.app",
       "country": "US",
@@ -245,10 +112,32 @@
       "residential": true,
       "suspected": false,
       "native": true,
-      "ms": 13
+      "ms": 63
     },
     {
-      "name": "🇺🇸 US · 家宽·原生 | Railway | 21",
+      "name": "🇺🇸 US · 家宽·原生 | Railway | 09",
+      "type": "vless",
+      "server": "x4g-production-zps54.up.railway.app",
+      "country": "US",
+      "isp": "Railway",
+      "residential": true,
+      "suspected": false,
+      "native": true,
+      "ms": 63
+    },
+    {
+      "name": "🇺🇸 US · 家宽·原生 | Railway | 10",
+      "type": "vmess",
+      "server": "am45enad-production.up.railway.app",
+      "country": "US",
+      "isp": "Railway",
+      "residential": true,
+      "suspected": false,
+      "native": true,
+      "ms": 64
+    },
+    {
+      "name": "🇺🇸 US · 家宽·原生 | Railway | 11",
       "type": "vless",
       "server": "marzban-node-production-de530.up.railway.app",
       "country": "US",
@@ -256,10 +145,131 @@
       "residential": true,
       "suspected": false,
       "native": true,
-      "ms": 13
+      "ms": 64
+    },
+    {
+      "name": "🇺🇸 US · 家宽·原生 | Railway | 12",
+      "type": "vless",
+      "server": "soskeynets-node-production-de530.up.railway.app",
+      "country": "US",
+      "isp": "Railway",
+      "residential": true,
+      "suspected": false,
+      "native": true,
+      "ms": 65
+    },
+    {
+      "name": "🇺🇸 US · 家宽·原生 | Railway | 13",
+      "type": "vless",
+      "server": "soskeynets-node-production-a5d6.up.railway.app",
+      "country": "US",
+      "isp": "Railway",
+      "residential": true,
+      "suspected": false,
+      "native": true,
+      "ms": 66
+    },
+    {
+      "name": "🇺🇸 US · 家宽·原生 | Railway | 14",
+      "type": "vmess",
+      "server": "linouitehgt-production.up.railway.app",
+      "country": "US",
+      "isp": "Railway",
+      "residential": true,
+      "suspected": false,
+      "native": true,
+      "ms": 67
+    },
+    {
+      "name": "🇺🇸 US · 家宽·原生 | Railway | 15",
+      "type": "vless",
+      "server": "x4g-production-7c06.up.railway.app",
+      "country": "US",
+      "isp": "Railway",
+      "residential": true,
+      "suspected": false,
+      "native": true,
+      "ms": 67
+    },
+    {
+      "name": "🇺🇸 US · 家宽·原生 | Railway | 16",
+      "type": "vless",
+      "server": "marzban-node-production-46eb.up.railway.app",
+      "country": "US",
+      "isp": "Railway",
+      "residential": true,
+      "suspected": false,
+      "native": true,
+      "ms": 68
+    },
+    {
+      "name": "🇺🇸 US · 家宽·原生 | Railway | 17",
+      "type": "vmess",
+      "server": "vtowesrqlmj-production.up.railway.app",
+      "country": "US",
+      "isp": "Railway",
+      "residential": true,
+      "suspected": false,
+      "native": true,
+      "ms": 70
+    },
+    {
+      "name": "🇺🇸 US · 家宽·原生 | Railway | 18",
+      "type": "vmess",
+      "server": "moeyuwdn-production.up.railway.app",
+      "country": "US",
+      "isp": "Railway",
+      "residential": true,
+      "suspected": false,
+      "native": true,
+      "ms": 72
+    },
+    {
+      "name": "🇺🇸 US · 家宽·原生 | Railway | 19",
+      "type": "vmess",
+      "server": "moer67gv-production.up.railway.app",
+      "country": "US",
+      "isp": "Railway",
+      "residential": true,
+      "suspected": false,
+      "native": true,
+      "ms": 72
+    },
+    {
+      "name": "🇺🇸 US · 家宽·原生 | Railway | 20",
+      "type": "vmess",
+      "server": "siderail-production-a994.up.railway.app",
+      "country": "US",
+      "isp": "Railway",
+      "residential": true,
+      "suspected": false,
+      "native": true,
+      "ms": 74
+    },
+    {
+      "name": "🇺🇸 US · 家宽·原生 | Railway | 21",
+      "type": "vmess",
+      "server": "panel-production-3905.up.railway.app",
+      "country": "US",
+      "isp": "Railway",
+      "residential": true,
+      "suspected": false,
+      "native": true,
+      "ms": 76
     },
     {
       "name": "🇺🇸 US · 家宽·原生 | Railway | 22",
+      "type": "vless",
+      "server": "soskeynets-node-production-46eb.up.railway.app",
+      "country": "US",
+      "isp": "Railway",
+      "residential": true,
+      "suspected": false,
+      "native": true,
+      "ms": 76
+    },
+    {
+      "name": "🇺🇸 US · 家宽·原生 | Railway | 23",
       "type": "vless",
       "server": "3x-ui-upgrade-production-1af6.up.railway.app",
       "country": "US",
@@ -267,32 +277,32 @@
       "residential": true,
       "suspected": false,
       "native": true,
-      "ms": 13
+      "ms": 79
     },
     {
-      "name": "🇺🇸 US · 家宽·原生 | G-Core Labs S.A. | 23",
+      "name": "🇺🇸 US · 家宽·原生 | Railway | 24",
       "type": "vless",
-      "server": "176.126.122.121",
+      "server": "x4g-production-d4c1.up.railway.app",
       "country": "US",
-      "isp": "G-Core Labs S.A.",
+      "isp": "Railway",
       "residential": true,
       "suspected": false,
       "native": true,
-      "ms": 17
+      "ms": 80
     },
     {
-      "name": "🇺🇸 US · 家宽·原生 | G-Core Labs S.A. | 24",
-      "type": "vless",
-      "server": "hostelers-vocatives.freevideochats.org",
+      "name": "🇺🇸 US · 家宽·原生 | Railway | 25",
+      "type": "vmess",
+      "server": "morteza456786tg-production.up.railway.app",
       "country": "US",
-      "isp": "G-Core Labs S.A.",
+      "isp": "Railway",
       "residential": true,
       "suspected": false,
       "native": true,
-      "ms": 50
+      "ms": 89
     },
     {
-      "name": "🇺🇸 US · 家宽·原生 | NetLab Global | 25",
+      "name": "🇺🇸 US · 家宽·原生 | NetLab Global | 26",
       "type": "anytls",
       "server": "72.249.200.68",
       "country": "US",
@@ -300,155 +310,12 @@
       "residential": true,
       "suspected": false,
       "native": true,
-      "ms": 59
+      "ms": 103
     },
     {
-      "name": "🇺🇸 US · ss | GTHost | 26",
-      "type": "ss",
-      "server": "38.99.82.34",
-      "country": "US",
-      "isp": "GTHost",
-      "residential": false,
-      "suspected": false,
-      "native": false,
-      "ms": 7
-    },
-    {
-      "name": "🇺🇸 US · vless | Ilia Baikov | 27",
-      "type": "vless",
-      "server": "185.95.231.156",
-      "country": "US",
-      "isp": "Ilia Baikov",
-      "residential": false,
-      "suspected": false,
-      "native": false,
-      "ms": 7
-    },
-    {
-      "name": "🇺🇸 US · vless | Railway | 28",
-      "type": "vless",
-      "server": "raygan.up.railway.app",
-      "country": "US",
-      "isp": "Railway",
-      "residential": false,
-      "suspected": false,
-      "native": false,
-      "ms": 13
-    },
-    {
-      "name": "🇺🇸 US · vless | OVH SAS | 29",
-      "type": "vless",
-      "server": "130.12.102.26",
-      "country": "US",
-      "isp": "OVH SAS",
-      "residential": false,
-      "suspected": false,
-      "native": false,
-      "ms": 15
-    },
-    {
-      "name": "🇺🇸 US · vmess | Cogent Communicati | 30",
-      "type": "vmess",
-      "server": "38.22.17.197",
-      "country": "US",
-      "isp": "Cogent Communications",
-      "residential": false,
-      "suspected": false,
-      "native": false,
-      "ms": 17
-    },
-    {
-      "name": "🇺🇸 US · vless | OVH SAS | 31",
-      "type": "vless",
-      "server": "130.12.102.125",
-      "country": "US",
-      "isp": "OVH SAS",
-      "residential": false,
-      "suspected": false,
-      "native": false,
-      "ms": 17
-    },
-    {
-      "name": "🇺🇸 US · ss | GTHost | 32",
-      "type": "ss",
-      "server": "38.121.43.18",
-      "country": "US",
-      "isp": "GTHost",
-      "residential": false,
-      "suspected": false,
-      "native": false,
-      "ms": 20
-    },
-    {
-      "name": "🇺🇸 US · ss | Cogent Communicati | 33",
-      "type": "ss",
-      "server": "38.22.17.219",
-      "country": "US",
-      "isp": "Cogent Communications",
-      "residential": false,
-      "suspected": false,
-      "native": false,
-      "ms": 20
-    },
-    {
-      "name": "🇺🇸 US · socks5 | Bunny Communicatio | 34",
-      "type": "socks5",
-      "server": "216.132.114.27",
-      "country": "US",
-      "isp": "Bunny Communications",
-      "residential": false,
-      "suspected": false,
-      "native": false,
-      "ms": 20
-    },
-    {
-      "name": "🇺🇸 US · ss | GTHost | 35",
-      "type": "ss",
-      "server": "38.121.43.225",
-      "country": "US",
-      "isp": "GTHost",
-      "residential": false,
-      "suspected": false,
-      "native": false,
-      "ms": 21
-    },
-    {
-      "name": "🇺🇸 US · ss | GTHost | 36",
+      "name": "🇺🇸 US · ss | GTHost | 27",
       "type": "ss",
       "server": "216.106.178.169",
-      "country": "US",
-      "isp": "GTHost",
-      "residential": false,
-      "suspected": false,
-      "native": false,
-      "ms": 21
-    },
-    {
-      "name": "🇺🇸 US · vless | Cogent Communicati | 37",
-      "type": "vless",
-      "server": "154.40.137.87",
-      "country": "US",
-      "isp": "Cogent Communications",
-      "residential": false,
-      "suspected": false,
-      "native": false,
-      "ms": 21
-    },
-    {
-      "name": "🇺🇸 US · ss | Cogent Communicati | 38",
-      "type": "ss",
-      "server": "38.22.17.129",
-      "country": "US",
-      "isp": "Cogent Communications",
-      "residential": false,
-      "suspected": false,
-      "native": false,
-      "ms": 22
-    },
-    {
-      "name": "🇺🇸 US · ss | GTHost | 39",
-      "type": "ss",
-      "server": "38.121.43.231",
       "country": "US",
       "isp": "GTHost",
       "residential": false,
@@ -457,18 +324,139 @@
       "ms": 23
     },
     {
-      "name": "🇺🇸 US · vless | ParkLogic Pty Ltd | 40",
-      "type": "vless",
-      "server": "s306.ccgfw.top",
+      "name": "🇺🇸 US · ss | GTHost | 28",
+      "type": "ss",
+      "server": "38.99.82.34",
       "country": "US",
-      "isp": "ParkLogic Pty Ltd",
+      "isp": "GTHost",
       "residential": false,
       "suspected": false,
       "native": false,
-      "ms": 28
+      "ms": 31
     },
     {
-      "name": "🇺🇸 US · vmess | GTHost | 41",
+      "name": "🇺🇸 US · vmess | Cogent Communicati | 29",
+      "type": "vmess",
+      "server": "38.22.17.197",
+      "country": "US",
+      "isp": "Cogent Communications",
+      "residential": false,
+      "suspected": false,
+      "native": false,
+      "ms": 31
+    },
+    {
+      "name": "🇺🇸 US · ss | GTHost | 30",
+      "type": "ss",
+      "server": "38.121.43.18",
+      "country": "US",
+      "isp": "GTHost",
+      "residential": false,
+      "suspected": false,
+      "native": false,
+      "ms": 33
+    },
+    {
+      "name": "🇺🇸 US · vless | Cogent Communicati | 31",
+      "type": "vless",
+      "server": "154.40.137.87",
+      "country": "US",
+      "isp": "Cogent Communications",
+      "residential": false,
+      "suspected": false,
+      "native": false,
+      "ms": 33
+    },
+    {
+      "name": "🇺🇸 US · ss | GTHost | 32",
+      "type": "ss",
+      "server": "38.121.43.225",
+      "country": "US",
+      "isp": "GTHost",
+      "residential": false,
+      "suspected": false,
+      "native": false,
+      "ms": 34
+    },
+    {
+      "name": "🇺🇸 US · vless | Ilia Baikov | 33",
+      "type": "vless",
+      "server": "185.95.231.156",
+      "country": "US",
+      "isp": "Ilia Baikov",
+      "residential": false,
+      "suspected": false,
+      "native": false,
+      "ms": 34
+    },
+    {
+      "name": "🇺🇸 US · ss | Cogent Communicati | 34",
+      "type": "ss",
+      "server": "38.22.17.129",
+      "country": "US",
+      "isp": "Cogent Communications",
+      "residential": false,
+      "suspected": false,
+      "native": false,
+      "ms": 36
+    },
+    {
+      "name": "🇺🇸 US · ss | Cogent Communicati | 35",
+      "type": "ss",
+      "server": "38.22.17.219",
+      "country": "US",
+      "isp": "Cogent Communications",
+      "residential": false,
+      "suspected": false,
+      "native": false,
+      "ms": 36
+    },
+    {
+      "name": "🇺🇸 US · ss | GTHost | 36",
+      "type": "ss",
+      "server": "38.121.43.231",
+      "country": "US",
+      "isp": "GTHost",
+      "residential": false,
+      "suspected": false,
+      "native": false,
+      "ms": 37
+    },
+    {
+      "name": "🇺🇸 US · http | M247 Europe SRL | 37",
+      "type": "http",
+      "server": "38.95.111.226",
+      "country": "US",
+      "isp": "M247 Europe SRL",
+      "residential": false,
+      "suspected": false,
+      "native": false,
+      "ms": 37
+    },
+    {
+      "name": "🇺🇸 US · vless | Multacom Corporati | 38",
+      "type": "vless",
+      "server": "148.135.86.162",
+      "country": "US",
+      "isp": "Multacom Corporation",
+      "residential": false,
+      "suspected": false,
+      "native": false,
+      "ms": 40
+    },
+    {
+      "name": "🇺🇸 US · vless | OVH SAS | 39",
+      "type": "vless",
+      "server": "130.12.102.125",
+      "country": "US",
+      "isp": "OVH SAS",
+      "residential": false,
+      "suspected": false,
+      "native": false,
+      "ms": 41
+    },
+    {
+      "name": "🇺🇸 US · vmess | GTHost | 40",
       "type": "vmess",
       "server": "38.110.1.246",
       "country": "US",
@@ -476,18 +464,29 @@
       "residential": false,
       "suspected": false,
       "native": false,
-      "ms": 29
+      "ms": 42
     },
     {
-      "name": "🇺🇸 US · http | 1515 ROUNDTABLE DR | 42",
-      "type": "http",
-      "server": "38.247.141.135",
+      "name": "🇺🇸 US · vless | OVH SAS | 41",
+      "type": "vless",
+      "server": "130.12.102.26",
       "country": "US",
-      "isp": "1515 ROUNDTABLE DR PROPERTY, LLC",
+      "isp": "OVH SAS",
       "residential": false,
       "suspected": false,
       "native": false,
-      "ms": 34
+      "ms": 42
+    },
+    {
+      "name": "🇺🇸 US · http | PEG TECH INC | 42",
+      "type": "http",
+      "server": "137.175.22.41",
+      "country": "US",
+      "isp": "PEG TECH INC",
+      "residential": false,
+      "suspected": false,
+      "native": false,
+      "ms": 45
     },
     {
       "name": "🇺🇸 US · ss | GTHost | 43",
@@ -498,21 +497,10 @@
       "residential": false,
       "suspected": false,
       "native": false,
-      "ms": 56
+      "ms": 46
     },
     {
-      "name": "🇺🇸 US · http | M247 Europe SRL | 44",
-      "type": "http",
-      "server": "38.95.111.226",
-      "country": "US",
-      "isp": "M247 Europe SRL",
-      "residential": false,
-      "suspected": false,
-      "native": false,
-      "ms": 59
-    },
-    {
-      "name": "🇺🇸 US · vless | Multacom Corporati | 45",
+      "name": "🇺🇸 US · vless | Multacom Corporati | 44",
       "type": "vless",
       "server": "113.20.1.233",
       "country": "US",
@@ -520,32 +508,10 @@
       "residential": false,
       "suspected": false,
       "native": false,
-      "ms": 63
+      "ms": 51
     },
     {
-      "name": "🇺🇸 US · vless | Multacom Corporati | 46",
-      "type": "vless",
-      "server": "148.135.86.162",
-      "country": "US",
-      "isp": "Multacom Corporation",
-      "residential": false,
-      "suspected": false,
-      "native": false,
-      "ms": 63
-    },
-    {
-      "name": "🇺🇸 US · http | PEG TECH INC | 47",
-      "type": "http",
-      "server": "fan.365747.xyz",
-      "country": "US",
-      "isp": "PEG TECH INC",
-      "residential": false,
-      "suspected": false,
-      "native": false,
-      "ms": 72
-    },
-    {
-      "name": "🇺🇸 US · vmess | PEG TECH INC | 48",
+      "name": "🇺🇸 US · vmess | PEG TECH INC | 45",
       "type": "vmess",
       "server": "38.11.69.48",
       "country": "US",
@@ -553,21 +519,43 @@
       "residential": false,
       "suspected": false,
       "native": false,
-      "ms": 73
+      "ms": 58
     },
     {
-      "name": "🇺🇸 US · http | PEG TECH INC | 49",
+      "name": "🇺🇸 US · vless | Railway | 46",
+      "type": "vless",
+      "server": "raygan.up.railway.app",
+      "country": "US",
+      "isp": "Railway",
+      "residential": false,
+      "suspected": false,
+      "native": false,
+      "ms": 63
+    },
+    {
+      "name": "🇺🇸 US · socks5 | Bunny Communicatio | 47",
+      "type": "socks5",
+      "server": "216.132.114.27",
+      "country": "US",
+      "isp": "Bunny Communications",
+      "residential": false,
+      "suspected": false,
+      "native": false,
+      "ms": 68
+    },
+    {
+      "name": "🇺🇸 US · http | PEG TECH INC | 48",
       "type": "http",
-      "server": "137.175.22.41",
+      "server": "fan.365747.xyz",
       "country": "US",
       "isp": "PEG TECH INC",
       "residential": false,
       "suspected": false,
       "native": false,
-      "ms": 73
+      "ms": 81
     },
     {
-      "name": "🇺🇸 US · http | FSC NETWORK LTD | 50",
+      "name": "🇺🇸 US · http | FSC NETWORK LTD | 49",
       "type": "http",
       "server": "154.26.192.123",
       "country": "US",
@@ -575,21 +563,21 @@
       "residential": false,
       "suspected": false,
       "native": false,
-      "ms": 86
+      "ms": 84
     },
     {
-      "name": "🇺🇸 US · ssr | PEG TECH INC | 51",
-      "type": "ssr",
-      "server": "ssr2.762988.xyz",
+      "name": "🇺🇸 US · vless | ParkLogic Pty Ltd | 50",
+      "type": "vless",
+      "server": "s306.ccgfw.top",
       "country": "US",
-      "isp": "PEG TECH INC",
+      "isp": "ParkLogic Pty Ltd",
       "residential": false,
       "suspected": false,
       "native": false,
-      "ms": 97
+      "ms": 108
     },
     {
-      "name": "🇺🇸 US · http | PEG TECH INC | 52",
+      "name": "🇺🇸 US · http | PEG TECH INC | 51",
       "type": "http",
       "server": "fan.226278.xyz",
       "country": "US",
@@ -597,103 +585,109 @@
       "residential": false,
       "suspected": false,
       "native": false,
-      "ms": 99
+      "ms": 120
     },
     {
-      "name": "🇺🇸 US · 机房 | Cloudflare London | 53",
-      "type": "vmess",
-      "server": "141.193.213.20",
+      "name": "🇺🇸 US · 移动 | Comcast Cable Comm | 52",
+      "type": "socks5",
+      "server": "23.230.200.136",
       "country": "US",
-      "isp": "Cloudflare London, LLC",
+      "isp": "Comcast Cable Communications, LLC",
       "residential": false,
       "suspected": false,
       "native": false,
-      "ms": 1
+      "ms": 59
     },
     {
-      "name": "🇺🇸 US · 机房 | Cloudflare London | 54",
-      "type": "vmess",
-      "server": "141.193.213.21",
+      "name": "🇺🇸 US · 机房 | Microsoft Corporat | 53",
+      "type": "vless",
+      "server": "microsoft.com",
       "country": "US",
-      "isp": "Cloudflare London, LLC",
+      "isp": "Microsoft Corporation",
       "residential": false,
       "suspected": false,
       "native": false,
-      "ms": 1
+      "ms": 2
+    },
+    {
+      "name": "🇺🇸 US · 机房 | Cloudflare Inc. | 54",
+      "type": "vmess",
+      "server": "172.66.0.1",
+      "country": "US",
+      "isp": "Cloudflare, Inc.",
+      "residential": false,
+      "suspected": false,
+      "native": false,
+      "ms": 5
     },
     {
       "name": "🇺🇸 US · 机房 | Cloudflare Inc. | 55",
-      "type": "vmess",
-      "server": "104.17.171.34",
+      "type": "vless",
+      "server": "104.18.37.228",
       "country": "US",
       "isp": "Cloudflare, Inc.",
       "residential": false,
       "suspected": false,
       "native": false,
-      "ms": 1
+      "ms": 5
     },
     {
       "name": "🇺🇸 US · 机房 | Cloudflare Inc. | 56",
-      "type": "vmess",
-      "server": "141.101.114.31",
+      "type": "trojan",
+      "server": "104.18.12.229",
       "country": "US",
       "isp": "Cloudflare, Inc.",
       "residential": false,
       "suspected": false,
       "native": false,
-      "ms": 1
+      "ms": 5
     },
     {
       "name": "🇺🇸 US · 机房 | Cloudflare Inc. | 57",
-      "type": "vmess",
-      "server": "172.67.152.183",
+      "type": "vless",
+      "server": "8.35.211.43",
       "country": "US",
       "isp": "Cloudflare, Inc.",
       "residential": false,
       "suspected": false,
       "native": false,
-      "ms": 1
+      "ms": 5
     },
     {
       "name": "🇺🇸 US · 机房 | Cloudflare Inc. | 58",
-      "type": "vmess",
-      "server": "104.16.61.8",
+      "type": "vless",
+      "server": "172.64.151.158",
       "country": "US",
       "isp": "Cloudflare, Inc.",
       "residential": false,
       "suspected": false,
       "native": false,
-      "ms": 1
+      "ms": 5
     },
     {
       "name": "🇺🇸 US · 机房 | Cloudflare Inc. | 59",
-      "type": "vmess",
-      "server": "104.19.47.20",
+      "type": "vless",
+      "server": "104.18.42.98",
       "country": "US",
       "isp": "Cloudflare, Inc.",
       "residential": false,
       "suspected": false,
       "native": false,
-      "ms": 1
+      "ms": 5
     },
     {
       "name": "🇺🇸 US · 机房 | Cloudflare Inc. | 60",
-      "type": "vmess",
-      "server": "172.66.130.130",
+      "type": "vless",
+      "server": "104.26.4.60",
       "country": "US",
       "isp": "Cloudflare, Inc.",
       "residential": false,
       "suspected": false,
       "native": false,
-      "ms": 1
+      "ms": 5
     }
   ],
   "errors": [
-    {
-      "source": "aiboboxx-clashfree",
-      "url": "https://raw.githubusercontent.com/aiboboxx/clashfree/main/sub.yml",
-      "error": "解析出 0 个节点"
-    },
     {
       "source": "Pawdroid-Free-servers",
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
@@ -702,6 +696,11 @@
     {
       "source": "a2470982985-getNode",
       "url": "https://raw.githubusercontent.com/a2470982985/getNode/main/clash.yaml",
+      "error": "解析出 0 个节点"
+    },
+    {
+      "source": "aiboboxx-clashfree",
+      "url": "https://raw.githubusercontent.com/aiboboxx/clashfree/main/sub.yml",
       "error": "解析出 0 个节点"
     },
     {
@@ -735,14 +734,14 @@
       "error": "https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/All_Configs_Sub.txt -> HTTP 404"
     },
     {
-      "source": "Epodonios-All",
-      "url": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt",
-      "error": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt -> HTTP 404"
-    },
-    {
       "source": "soroush-mixed",
       "url": "https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/splitted/mixed",
       "error": "https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/splitted/mixed -> HTTP 404"
+    },
+    {
+      "source": "Epodonios-All",
+      "url": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt",
+      "error": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt -> HTTP 404"
     }
   ],
   "reference": [
@@ -757,5 +756,5 @@
       "note": "公开学术实验项目，提供 OpenVPN/SSL-VPN，非 clash 协议；本项目单独产出 .ovpn 包。"
     }
   ],
-  "elapsed_s": 68.2
+  "elapsed_s": 73.2
 }
