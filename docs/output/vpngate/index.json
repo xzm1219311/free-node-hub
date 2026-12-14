@@ -1,18 +1,10 @@
 [
   {
     "file": "vpngate-US-01.ovpn",
-    "host": "vpn653088547",
-    "ip": "172.114.94.115",
+    "host": "vpn129127207",
+    "ip": "35.239.129.173",
     "country": "US",
-    "speed_mbps": 403.83,
-    "ping_ms": 15
-  },
-  {
-    "file": "vpngate-US-02.ovpn",
-    "host": "vpn802410318",
-    "ip": "64.44.31.151",
-    "country": "US",
-    "speed_mbps": 42.0,
-    "ping_ms": 3
+    "speed_mbps": 43.77,
+    "ping_ms": 1
   }
 ]
