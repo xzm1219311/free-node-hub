@@ -4,15 +4,15 @@
     "host": "vpn802410318",
     "ip": "64.44.31.151",
     "country": "US",
-    "speed_mbps": 586.32,
+    "speed_mbps": 567.89,
     "ping_ms": 3
   },
   {
     "file": "vpngate-US-02.ovpn",
-    "host": "vpn147763388",
-    "ip": "38.15.218.123",
+    "host": "vpn445617380",
+    "ip": "47.153.119.84",
     "country": "US",
-    "speed_mbps": 140.9,
-    "ping_ms": 18
+    "speed_mbps": 373.64,
+    "ping_ms": 2
   }
 ]
