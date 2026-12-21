@@ -1,5 +1,5 @@
 {
   "ok": false,
   "reason": "validate: clash.yaml 含 Clash 不支持的代理类型: shadowsocks",
-  "checked_at": "2026-12-21 07:59:49"
+  "checked_at": "2026-12-21 10:18:12"
 }
