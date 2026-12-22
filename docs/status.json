@@ -1,5 +1,17 @@
 {
-  "ok": false,
-  "reason": "validate: clash.yaml 含 Clash 不支持的代理类型: shadowsocks",
-  "checked_at": "2026-12-22 19:15:18"
+  "ok": true,
+  "updated_at": "2026-12-22 21:55:59",
+  "updated_ts": 1797976561,
+  "count": 600,
+  "counts": {
+    "clash": 600,
+    "clash_lite": 600,
+    "clash_ascii": 600,
+    "singbox": 552,
+    "base64": 552
+  },
+  "sources_ok": 40,
+  "sources_total": 50,
+  "repo": "xzm1219311/free-node-hub",
+  "elapsed_s": 64.1
 }
