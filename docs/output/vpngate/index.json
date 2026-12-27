@@ -1,322 +1,322 @@
 [
   {
     "file": "vpngate-JP-01.ovpn",
-    "host": "public-vpn-229",
-    "ip": "219.100.37.217",
+    "host": "public-vpn-152",
+    "ip": "219.100.37.96",
     "country": "JP",
-    "speed_mbps": 178.72,
-    "ping_ms": 22
-  },
-  {
-    "file": "vpngate-JP-02.ovpn",
-    "host": "public-vpn-0",
-    "ip": "219.100.37.18",
-    "country": "JP",
-    "speed_mbps": 407.49,
-    "ping_ms": 26
-  },
-  {
-    "file": "vpngate-JP-03.ovpn",
-    "host": "public-vpn-156",
-    "ip": "219.100.37.95",
-    "country": "JP",
-    "speed_mbps": 220.83,
-    "ping_ms": 25
-  },
-  {
-    "file": "vpngate-JP-04.ovpn",
-    "host": "public-vpn-88",
-    "ip": "219.100.37.30",
-    "country": "JP",
-    "speed_mbps": 202.49,
-    "ping_ms": 15
-  },
-  {
-    "file": "vpngate-JP-05.ovpn",
-    "host": "public-vpn-66",
-    "ip": "219.100.37.52",
-    "country": "JP",
-    "speed_mbps": 393.5,
-    "ping_ms": 14
-  },
-  {
-    "file": "vpngate-JP-06.ovpn",
-    "host": "public-vpn-155",
-    "ip": "219.100.37.110",
-    "country": "JP",
-    "speed_mbps": 196.54,
-    "ping_ms": 20
-  },
-  {
-    "file": "vpngate-JP-07.ovpn",
-    "host": "public-vpn-241",
-    "ip": "219.100.37.182",
-    "country": "JP",
-    "speed_mbps": 370.06,
-    "ping_ms": 10
-  },
-  {
-    "file": "vpngate-JP-08.ovpn",
-    "host": "public-vpn-201",
-    "ip": "219.100.37.212",
-    "country": "JP",
-    "speed_mbps": 153.04,
-    "ping_ms": 11
-  },
-  {
-    "file": "vpngate-JP-09.ovpn",
-    "host": "public-vpn-194",
-    "ip": "219.100.37.210",
-    "country": "JP",
-    "speed_mbps": 387.59,
-    "ping_ms": 11
-  },
-  {
-    "file": "vpngate-JP-10.ovpn",
-    "host": "public-vpn-242",
-    "ip": "219.100.37.186",
-    "country": "JP",
-    "speed_mbps": 246.6,
-    "ping_ms": 10
-  },
-  {
-    "file": "vpngate-JP-11.ovpn",
-    "host": "public-vpn-111",
-    "ip": "219.100.37.59",
-    "country": "JP",
-    "speed_mbps": 220.84,
-    "ping_ms": 27
-  },
-  {
-    "file": "vpngate-JP-12.ovpn",
-    "host": "public-vpn-189",
-    "ip": "219.100.37.180",
-    "country": "JP",
-    "speed_mbps": 698.27,
+    "speed_mbps": 283.08,
     "ping_ms": 13
   },
   {
-    "file": "vpngate-JP-13.ovpn",
-    "host": "public-vpn-45",
-    "ip": "219.100.37.9",
+    "file": "vpngate-JP-02.ovpn",
+    "host": "public-vpn-71",
+    "ip": "219.100.37.25",
     "country": "JP",
-    "speed_mbps": 151.58,
-    "ping_ms": 10
+    "speed_mbps": 413.44,
+    "ping_ms": 16
   },
   {
-    "file": "vpngate-JP-14.ovpn",
-    "host": "public-vpn-217",
-    "ip": "219.100.37.222",
+    "file": "vpngate-JP-03.ovpn",
+    "host": "public-vpn-124",
+    "ip": "219.100.37.102",
     "country": "JP",
-    "speed_mbps": 200.54,
-    "ping_ms": 10
+    "speed_mbps": 497.2,
+    "ping_ms": 31
   },
   {
-    "file": "vpngate-JP-15.ovpn",
-    "host": "public-vpn-135",
-    "ip": "219.100.37.93",
+    "file": "vpngate-JP-04.ovpn",
+    "host": "public-vpn-201",
+    "ip": "219.100.37.212",
     "country": "JP",
-    "speed_mbps": 210.84,
+    "speed_mbps": 392.25,
     "ping_ms": 28
   },
   {
-    "file": "vpngate-JP-16.ovpn",
-    "host": "vpn285384220",
-    "ip": "221.29.9.12",
+    "file": "vpngate-JP-05.ovpn",
+    "host": "public-vpn-225",
+    "ip": "219.100.37.219",
     "country": "JP",
-    "speed_mbps": 88.24,
-    "ping_ms": 4
+    "speed_mbps": 288.0,
+    "ping_ms": 25
   },
   {
-    "file": "vpngate-JP-17.ovpn",
-    "host": "vpn576080304",
-    "ip": "126.145.125.132",
+    "file": "vpngate-JP-06.ovpn",
+    "host": "public-vpn-67",
+    "ip": "219.100.37.84",
     "country": "JP",
-    "speed_mbps": 168.8,
-    "ping_ms": 14
-  },
-  {
-    "file": "vpngate-JP-18.ovpn",
-    "host": "vpn716187063",
-    "ip": "133.114.90.172",
-    "country": "JP",
-    "speed_mbps": 272.87,
-    "ping_ms": 2
-  },
-  {
-    "file": "vpngate-JP-19.ovpn",
-    "host": "vpn678504843",
-    "ip": "219.104.84.18",
-    "country": "JP",
-    "speed_mbps": 332.97,
-    "ping_ms": 1
-  },
-  {
-    "file": "vpngate-KR-20.ovpn",
-    "host": "vpn165170511",
-    "ip": "175.199.235.10",
-    "country": "KR",
-    "speed_mbps": 99.43,
-    "ping_ms": 24
-  },
-  {
-    "file": "vpngate-JP-21.ovpn",
-    "host": "vpn356607128",
-    "ip": "180.198.151.58",
-    "country": "JP",
-    "speed_mbps": 1154.01,
-    "ping_ms": 6
-  },
-  {
-    "file": "vpngate-JP-22.ovpn",
-    "host": "vpn836738396",
-    "ip": "60.108.9.205",
-    "country": "JP",
-    "speed_mbps": 74.65,
-    "ping_ms": 7
-  },
-  {
-    "file": "vpngate-FR-23.ovpn",
-    "host": "snmarron",
-    "ip": "45.152.19.83",
-    "country": "FR",
-    "speed_mbps": 141.41,
+    "speed_mbps": 717.0,
     "ping_ms": 15
   },
   {
-    "file": "vpngate-JP-24.ovpn",
-    "host": "vpn956734226",
-    "ip": "126.15.45.144",
+    "file": "vpngate-JP-07.ovpn",
+    "host": "public-vpn-236",
+    "ip": "219.100.37.191",
     "country": "JP",
-    "speed_mbps": 391.79,
-    "ping_ms": 5
+    "speed_mbps": 351.47,
+    "ping_ms": 21
   },
   {
-    "file": "vpngate-KR-25.ovpn",
-    "host": "vpn780884596",
-    "ip": "59.15.245.216",
-    "country": "KR",
-    "speed_mbps": 372.09,
-    "ping_ms": 30
-  },
-  {
-    "file": "vpngate-KR-26.ovpn",
-    "host": "vpn658559967",
-    "ip": "222.118.238.58",
-    "country": "KR",
-    "speed_mbps": 91.78,
-    "ping_ms": 38
-  },
-  {
-    "file": "vpngate-JP-27.ovpn",
-    "host": "public-vpn-109",
-    "ip": "219.100.37.86",
+    "file": "vpngate-JP-08.ovpn",
+    "host": "public-vpn-200",
+    "ip": "219.100.37.213",
     "country": "JP",
-    "speed_mbps": 203.99,
+    "speed_mbps": 311.12,
+    "ping_ms": 29
+  },
+  {
+    "file": "vpngate-JP-09.ovpn",
+    "host": "public-vpn-164",
+    "ip": "219.100.37.128",
+    "country": "JP",
+    "speed_mbps": 422.82,
     "ping_ms": 9
   },
   {
-    "file": "vpngate-PL-28.ovpn",
-    "host": "vpn712024869",
-    "ip": "91.236.85.5",
-    "country": "PL",
-    "speed_mbps": 394.65,
-    "ping_ms": 14
+    "file": "vpngate-JP-10.ovpn",
+    "host": "public-vpn-105",
+    "ip": "219.100.37.85",
+    "country": "JP",
+    "speed_mbps": 820.13,
+    "ping_ms": 13
   },
   {
-    "file": "vpngate-KR-29.ovpn",
-    "host": "vpn116713335",
-    "ip": "221.155.252.231",
-    "country": "KR",
-    "speed_mbps": 374.28,
-    "ping_ms": 31
+    "file": "vpngate-JP-11.ovpn",
+    "host": "public-vpn-44",
+    "ip": "219.100.37.8",
+    "country": "JP",
+    "speed_mbps": 344.58,
+    "ping_ms": 12
   },
   {
-    "file": "vpngate-GB-30.ovpn",
-    "host": "vpn836478134",
-    "ip": "185.238.28.73",
-    "country": "GB",
-    "speed_mbps": 217.45,
+    "file": "vpngate-JP-12.ovpn",
+    "host": "public-vpn-226",
+    "ip": "219.100.37.201",
+    "country": "JP",
+    "speed_mbps": 302.28,
+    "ping_ms": 23
+  },
+  {
+    "file": "vpngate-JP-13.ovpn",
+    "host": "vpn501671840",
+    "ip": "119.83.242.105",
+    "country": "JP",
+    "speed_mbps": 50.39,
+    "ping_ms": 9
+  },
+  {
+    "file": "vpngate-JP-14.ovpn",
+    "host": "vpn390088297",
+    "ip": "114.181.167.143",
+    "country": "JP",
+    "speed_mbps": 194.79,
+    "ping_ms": 5
+  },
+  {
+    "file": "vpngate-JP-15.ovpn",
+    "host": "vpn254588575",
+    "ip": "159.28.242.14",
+    "country": "JP",
+    "speed_mbps": 665.32,
+    "ping_ms": 1
+  },
+  {
+    "file": "vpngate-JP-16.ovpn",
+    "host": "public-vpn-88",
+    "ip": "219.100.37.30",
+    "country": "JP",
+    "speed_mbps": 331.26,
     "ping_ms": 8
   },
   {
-    "file": "vpngate-KR-31.ovpn",
-    "host": "vpn899921492",
-    "ip": "121.138.244.175",
+    "file": "vpngate-JP-17.ovpn",
+    "host": "vpn313136357",
+    "ip": "118.156.137.250",
+    "country": "JP",
+    "speed_mbps": 926.24,
+    "ping_ms": 3
+  },
+  {
+    "file": "vpngate-KR-18.ovpn",
+    "host": "vpn989831977",
+    "ip": "119.194.239.138",
     "country": "KR",
-    "speed_mbps": 92.62,
+    "speed_mbps": 434.48,
     "ping_ms": 31
   },
   {
-    "file": "vpngate-KR-32.ovpn",
-    "host": "vpn652846425",
-    "ip": "121.128.143.221",
+    "file": "vpngate-KR-19.ovpn",
+    "host": "vpn780884596",
+    "ip": "59.15.245.216",
     "country": "KR",
-    "speed_mbps": 92.95,
+    "speed_mbps": 89.92,
     "ping_ms": 31
   },
   {
-    "file": "vpngate-KR-33.ovpn",
-    "host": "vpn892429087",
-    "ip": "211.47.106.181",
+    "file": "vpngate-KR-20.ovpn",
+    "host": "vpn408435278",
+    "ip": "183.106.84.223",
     "country": "KR",
-    "speed_mbps": 65.65,
+    "speed_mbps": 275.62,
+    "ping_ms": 27
+  },
+  {
+    "file": "vpngate-KR-21.ovpn",
+    "host": "vpn813440287",
+    "ip": "119.196.23.11",
+    "country": "KR",
+    "speed_mbps": 746.59,
     "ping_ms": 31
   },
   {
-    "file": "vpngate-JP-34.ovpn",
+    "file": "vpngate-JP-22.ovpn",
+    "host": "vpn570604960",
+    "ip": "36.2.152.214",
+    "country": "JP",
+    "speed_mbps": 641.5,
+    "ping_ms": 5
+  },
+  {
+    "file": "vpngate-JP-23.ovpn",
+    "host": "vpn842797867",
+    "ip": "39.110.15.218",
+    "country": "JP",
+    "speed_mbps": 452.22,
+    "ping_ms": 2
+  },
+  {
+    "file": "vpngate-KR-24.ovpn",
+    "host": "vpn612090265",
+    "ip": "211.44.188.45",
+    "country": "KR",
+    "speed_mbps": 642.58,
+    "ping_ms": 28
+  },
+  {
+    "file": "vpngate-KR-25.ovpn",
+    "host": "vpn941088687",
+    "ip": "14.43.110.228",
+    "country": "KR",
+    "speed_mbps": 57.51,
+    "ping_ms": 25
+  },
+  {
+    "file": "vpngate-JP-26.ovpn",
     "host": "2i6",
     "ip": "103.152.178.63",
     "country": "JP",
-    "speed_mbps": 37.8,
+    "speed_mbps": 40.17,
     "ping_ms": 20
   },
   {
-    "file": "vpngate-KR-35.ovpn",
-    "host": "vpn799731089",
-    "ip": "121.185.107.63",
-    "country": "KR",
-    "speed_mbps": 59.06,
-    "ping_ms": 32
+    "file": "vpngate-JP-27.ovpn",
+    "host": "laud",
+    "ip": "115.179.206.241",
+    "country": "JP",
+    "speed_mbps": 128.97,
+    "ping_ms": 15
   },
   {
-    "file": "vpngate-JP-36.ovpn",
-    "host": "vpn481731763",
-    "ip": "126.200.176.161",
+    "file": "vpngate-KR-28.ovpn",
+    "host": "vpn218369883",
+    "ip": "221.159.176.55",
+    "country": "KR",
+    "speed_mbps": 78.71,
+    "ping_ms": 27
+  },
+  {
+    "file": "vpngate-KR-29.ovpn",
+    "host": "vpn309937355",
+    "ip": "118.34.249.198",
+    "country": "KR",
+    "speed_mbps": 443.97,
+    "ping_ms": 33
+  },
+  {
+    "file": "vpngate-KR-30.ovpn",
+    "host": "vpn783575401",
+    "ip": "121.184.45.123",
+    "country": "KR",
+    "speed_mbps": 433.64,
+    "ping_ms": 29
+  },
+  {
+    "file": "vpngate-KR-31.ovpn",
+    "host": "vpn348580824",
+    "ip": "121.165.121.91",
+    "country": "KR",
+    "speed_mbps": 76.58,
+    "ping_ms": 33
+  },
+  {
+    "file": "vpngate-JP-32.ovpn",
+    "host": "vpn133034159",
+    "ip": "58.87.159.114",
     "country": "JP",
-    "speed_mbps": 235.36,
-    "ping_ms": 4
+    "speed_mbps": 806.88,
+    "ping_ms": 1
+  },
+  {
+    "file": "vpngate-JP-33.ovpn",
+    "host": "vpn796961594",
+    "ip": "14.101.50.181",
+    "country": "JP",
+    "speed_mbps": 442.73,
+    "ping_ms": 22
+  },
+  {
+    "file": "vpngate-JP-34.ovpn",
+    "host": "public-vpn-118",
+    "ip": "219.100.37.87",
+    "country": "JP",
+    "speed_mbps": 460.08,
+    "ping_ms": 23
+  },
+  {
+    "file": "vpngate-KR-35.ovpn",
+    "host": "vpn864577769",
+    "ip": "125.140.60.105",
+    "country": "KR",
+    "speed_mbps": 533.06,
+    "ping_ms": 35
+  },
+  {
+    "file": "vpngate-KR-36.ovpn",
+    "host": "vpn890613352",
+    "ip": "1.253.137.231",
+    "country": "KR",
+    "speed_mbps": 443.58,
+    "ping_ms": 37
   },
   {
     "file": "vpngate-KR-37.ovpn",
-    "host": "vpn112085302",
-    "ip": "58.120.95.249",
+    "host": "vpn679853140",
+    "ip": "112.186.140.145",
     "country": "KR",
-    "speed_mbps": 869.1,
+    "speed_mbps": 23.38,
     "ping_ms": 31
   },
   {
     "file": "vpngate-KR-38.ovpn",
-    "host": "vpn473637404",
-    "ip": "121.185.97.84",
+    "host": "vpn454053944",
+    "ip": "119.64.168.108",
     "country": "KR",
-    "speed_mbps": 833.85,
-    "ping_ms": 30
+    "speed_mbps": 99.14,
+    "ping_ms": 36
   },
   {
     "file": "vpngate-KR-39.ovpn",
-    "host": "vpn892904401",
-    "ip": "14.51.43.165",
+    "host": "vpn608276694",
+    "ip": "175.124.165.122",
     "country": "KR",
-    "speed_mbps": 344.65,
-    "ping_ms": 28
+    "speed_mbps": 625.1,
+    "ping_ms": 31
   },
   {
-    "file": "vpngate-KR-40.ovpn",
-    "host": "vpn215791012",
-    "ip": "118.33.153.180",
-    "country": "KR",
-    "speed_mbps": 99.4,
-    "ping_ms": 34
+    "file": "vpngate-JP-40.ovpn",
+    "host": "public-vpn-217",
+    "ip": "219.100.37.222",
+    "country": "JP",
+    "speed_mbps": 328.56,
+    "ping_ms": 11
   }
 ]
